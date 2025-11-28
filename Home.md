@@ -24,6 +24,7 @@
 *   **[Development](Development)**: Contributing to odinnordico.github.io and understanding the architecture.
 *   **[Third Party Libraries](Third-Party-Libraries)**: Understanding the core libraries that power odinnordico.github.io.
 *   **[Troubleshooting](Troubleshooting)**: Solutions to common issues.
+*   **[Contributing to the Wiki](Contributing-to-the-Wiki)**: How to contribute to the project documentation.
 
 ## Project Status
 
