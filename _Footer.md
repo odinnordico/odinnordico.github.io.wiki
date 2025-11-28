@@ -1,1 +1,1 @@
-<iframe src="https://github.com/sponsors/odinnordico/card" title="Sponsor odinnordico" height="225" width="600" style="border: 0;"></iframe>
+Support odinnordico's open source work [❤️ Sponsor](https://github.com/sponsors/odinnordico?o=esb)
